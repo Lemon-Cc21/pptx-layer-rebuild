@@ -1,0 +1,4 @@
+interface:
+  display_name: "分层还原可编辑 PPT"
+  short_description: "Rebuild image slides as editable PowerPoint"
+  default_prompt: "用 $pptx-layer-rebuild 把附件分层还原成可编辑的 PPTX，按原稿逐页检查。"

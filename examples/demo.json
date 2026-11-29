@@ -1,0 +1,24 @@
+{
+  "width": 1280,
+  "height": 720,
+  "slides": [
+    {
+      "background": "#E9EFF8",
+      "objects": [
+        {"type":"text","name":"页眉","box":[54,35,360,22],"text":"ILLUSTRATIVE DATA","font":"Arial","size":16,"bold":true,"color":"#41668E"},
+        {"type":"text","name":"主标题","box":[53,70,1090,70],"font":"Microsoft YaHei","size":47,"bold":true,"color":"#152F51","paragraphs":[{"runs":[{"text":"能源与算力"},{"text":"方案对照","color":"#2B6FC7"}]}]},
+        {"type":"shape","name":"样例说明卡片","box":[52,157,510,140],"geometry":"roundRect","fill":"#F6F9FE","stroke":"#C6D6EB"},
+        {"type":"text","name":"样例说明","box":[76,177,464,93],"font":"Microsoft YaHei","size":23,"color":"#234872","paragraphs":["以下指标均为虚构数据。","表格与图表可以分别编辑。"]},
+        {"type":"image","name":"独立校园插图","box":[598,152,326,148],"path":"campus.png","alt":"自制的风机与数据机房插画"},
+        {"type":"shape","name":"比较表底板","box":[52,324,510,316],"geometry":"roundRect","fill":"#F6F9FE","stroke":"#C6D6EB"},
+        {"type":"text","name":"比较表标题","box":[77,347,385,34],"text":"季度方案","font":"Microsoft YaHei","size":24,"color":"#152F51","bold":true},
+        {"type":"table","name":"方案指标表","box":[76,403,462,164],"rows":[["方案","周期","指标"],["示例 A","第一季度","24"],["示例 B","第二季度","31"]],"column_widths":[156,153,153],"row_heights":[54,55,55],"header_fill":"#204E83","header_color":"#FFFFFF","fill":"#EDF4FD","color":"#214568","size":19,"font":"Microsoft YaHei"},
+        {"type":"shape","name":"指标图底板","box":[587,324,641,316],"geometry":"roundRect","fill":"#F6F9FE","stroke":"#C6D6EB"},
+        {"type":"text","name":"指标图标题","box":[618,347,460,37],"text":"两个季度的示例指标","font":"Microsoft YaHei","size":24,"color":"#152F51","bold":true},
+        {"type":"chart","name":"示例指标柱形图","box":[615,390,566,218],"chart_type":"column","categories":["第一季度","第二季度"],"series":[{"name":"示例指标","values":[24,31],"fill":"#4385DE"}]},
+        {"type":"line","name":"页脚分隔线","from":[55,665],"to":[1226,665],"stroke":"#BCCCDF","stroke_width":1},
+        {"type":"text","name":"页脚","box":[55,679,690,26],"text":"分层重建演示 · 原创素材与虚构数据","font":"Microsoft YaHei","size":14,"color":"#587396"}
+      ]
+    }
+  ]
+}
